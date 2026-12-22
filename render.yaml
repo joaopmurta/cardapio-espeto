@@ -1,0 +1,9 @@
+# Render Blueprint: site estático do cardápio (plano gratuito).
+# No painel do Render: New > Blueprint > escolher este repositório > Apply.
+services:
+  - type: web
+    runtime: static
+    name: cardapio-espeto
+    buildCommand: python3 build.py
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: false

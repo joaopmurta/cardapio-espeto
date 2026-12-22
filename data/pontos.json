@@ -1,0 +1,11 @@
+{
+ "titulo_pt": "Como você gosta da carne?",
+ "titulo_en": "How do you like your steak?",
+ "pontos": [
+  { "id": "mal-passada", "pt": "Mal passada", "en": "Rare", "explica_pt": "Centro vermelho", "explica_en": "Red center", "cor": "#B0172E" },
+  { "id": "ao-ponto-para-mal", "pt": "Ao ponto para mal", "en": "Medium rare", "explica_pt": "Centro vermelho e quente", "explica_en": "Warm red center", "cor": "#C8374A" },
+  { "id": "ao-ponto", "pt": "Ao ponto", "en": "Medium", "explica_pt": "Centro rosado", "explica_en": "Pink center", "cor": "#D9737C" },
+  { "id": "ao-ponto-para-bem", "pt": "Ao ponto para bem", "en": "Medium well", "explica_pt": "Levemente rosado", "explica_en": "Slightly pink", "cor": "#C49A88" },
+  { "id": "bem-passada", "pt": "Bem passada", "en": "Well done", "explica_pt": "Sem rosado", "explica_en": "No pink", "cor": "#8C6B5C" }
+ ]
+}

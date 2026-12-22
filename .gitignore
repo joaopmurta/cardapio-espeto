@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+*.pdf
+*:Zone.Identifier
+qr/
+.env
+.venv/
+db.sqlite3
+# fora do repositório público (ficam só no computador)
+panel/
+docs/

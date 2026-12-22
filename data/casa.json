@@ -1,0 +1,77 @@
+{
+ "nome": "Espetô",
+ "endereco": {
+  "texto": "Rua Sergipe, 1440 • Savassi/BH",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Espet%C3%B4+Rua+Sergipe+1440+Savassi+Belo+Horizonte"
+ },
+ "horarios": [
+  {
+   "dias": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "abre": "17:00",
+   "fecha": "24:00"
+  },
+  {
+   "dias": [
+    5,
+    6
+   ],
+   "abre": "17:00",
+   "fecha": "25:00"
+  },
+  {
+   "dias": [
+    0
+   ],
+   "abre": "16:00",
+   "fecha": "23:00"
+  }
+ ],
+ "virada_do_dia": "05:00",
+ "couvert": false,
+ "aviso_couvert": "Sem couvert! Boa música é com a gente.",
+ "whatsapp": {
+  "numero": "5531982939269",
+  "mensagem": "Olá! Vim pelo cardápio e quero saber sobre reservas, aniversários e confraternizações."
+ },
+ "wifi": {
+  "rede": "Cliente-Espetô",
+  "senha": "cliente@Espeto"
+ },
+ "links": {
+  "instagram": "https://www.instagram.com/vemproespeto",
+  "todentrouai": "https://www.instagram.com/todentrouai",
+  "avaliar_google": "https://share.google/ozfYP6Lnzn5HbllmC"
+ },
+ "fotos": {
+  "inicio": "img/fotos/churrasqueira.webp",
+  "aniversario": "img/fotos/aniversario.webp",
+  "endereco": "img/fotos/fachada.webp"
+ },
+ "exibicao_itens": {
+  "padrao": "lista",
+  "alternador": false
+ },
+ "indexar_no_google": true,
+ "site": "https://vemproespeto.com.br",
+ "umami": {
+  "script": "https://cloud.umami.is/script.js",
+  "website_id": "d122eb18-f274-4d4a-9b99-62429e7c70b5"
+ },
+ "letreiro_fixo": [
+  {
+   "texto": "No Portuguese? We got you!",
+   "link": "/guia/"
+  },
+  {
+   "texto": "Vem pro Espetô!",
+   "link": null
+  }
+ ],
+ "aviso_disponibilidade": "Disponibilidade sujeita ao estoque do dia. Consulte o atendente.",
+ "aviso_idade": "Proibida a venda de bebidas alcoólicas para menores de 18 anos."
+}

@@ -1,0 +1,12 @@
+{
+ "destaques": [
+  {
+   "id": "volei-mundial-2026",
+   "imagem": "img/destaques/volei-mundial.webp",
+   "alt": "Domingo, 13, ao vivo: Mundial de Clubes de Vôlei Feminino. Vôlei no Espetô!",
+   "link": null,
+   "ate": "2026-12-13",
+   "ativo": true
+  }
+ ]
+}

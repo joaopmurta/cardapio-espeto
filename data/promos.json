@@ -1,0 +1,86 @@
+{
+ "rotulo_regras": "Regras · Rules · Reglas",
+ "promocoes": [
+  {
+   "id": "segunda-amstel",
+   "tipo": "semanal",
+   "dia_semana": 1,
+   "titulo": "Segunda",
+   "oferta": "Amstel 600 ml",
+   "destaque": "R$ 11,99",
+   "hora_fim": "21:00",
+   "regras": [
+    "Promoção válida até as 21h. Horário sujeito a prorrogação.",
+    "Todas as fichas devem ser compradas e consumidas até o horário da promoção.",
+    "As fichas valem apenas no dia da compra."
+   ],
+   "itens": [{ "item": "cervejas-amstel-600", "variante": null }],
+   "selo_item": "Hoje até 21h: R$ 11,99",
+   "ativa": true
+  },
+  {
+   "id": "terca-caipirinha",
+   "tipo": "semanal",
+   "dia_semana": 2,
+   "titulo": "Terça",
+   "oferta": "Caipirinha de limão",
+   "destaque": "em dobro",
+   "hora_fim": "21:00",
+   "regras": [
+    "Promoção válida até as 21h. Horário sujeito a prorrogação.",
+    "Você recebe duas fichas: a do pedido e a do brinde. Pode pegar o brinde depois, dentro do horário.",
+    "Todas as fichas devem ser compradas e consumidas até o horário da promoção.",
+    "As fichas valem apenas no dia da compra."
+   ],
+   "itens": [{ "item": "drinks-caipirinha-limao", "variante": null }],
+   "selo_item": "Hoje em dobro até 21h",
+   "ativa": true
+  },
+  {
+   "id": "quarta-chopp",
+   "tipo": "semanal",
+   "dia_semana": 3,
+   "titulo": "Quarta",
+   "oferta": "Chopp 300 ml",
+   "destaque": "em dobro",
+   "hora_fim": "21:00",
+   "regras": [
+    "Promoção válida até as 21h. Horário sujeito a prorrogação.",
+    "Vale para o chopp de 300 ml.",
+    "Você recebe duas fichas: a do pedido e a do brinde. Pode pegar o brinde depois, dentro do horário.",
+    "Todas as fichas devem ser compradas e consumidas até o horário da promoção.",
+    "As fichas valem apenas no dia da compra."
+   ],
+   "itens": [{ "item": "chopp-krug-pilsen", "variante": "300ml" }],
+   "selo_item": "Hoje em dobro até 21h",
+   "ativa": true
+  },
+  {
+   "id": "quinta-aperol",
+   "tipo": "semanal",
+   "dia_semana": 4,
+   "titulo": "Quinta",
+   "oferta": "Aperol Spritz",
+   "destaque": "em dobro a noite toda",
+   "hora_fim": "24:00",
+   "regras": [
+    "Promoção válida até meia-noite (horário de encerramento). Horário sujeito a prorrogação.",
+    "Você recebe duas fichas: a do pedido e a do brinde. Pode pegar o brinde depois, dentro do horário.",
+    "Todas as fichas devem ser compradas e consumidas até o horário da promoção.",
+    "As fichas valem apenas no dia da compra."
+   ],
+   "itens": [{ "item": "drinks-aperol-spritz", "variante": null }],
+   "selo_item": "Hoje em dobro até 00h",
+   "ativa": true
+  }
+ ],
+ "especial": {
+  "titulo": "Oferta especial",
+  "regras": [
+   "Todas as fichas devem ser compradas e consumidas até o horário da promoção.",
+   "As fichas valem apenas no dia da compra."
+  ],
+  "inicio": null,
+  "fim": null
+ }
+}

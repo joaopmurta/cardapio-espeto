@@ -1,0 +1,673 @@
+{
+ "titulo": "We got you! · ¡Te ayudamos!",
+ "instrucao_en": "Show the word to the waiter.",
+ "instrucao_es": "Muestra la palabra al mesero.",
+ "secoes": [
+  {
+   "id": "comidas",
+   "en": "Food",
+   "es": "Comida"
+  },
+  {
+   "id": "bebidas",
+   "en": "Drinks",
+   "es": "Bebidas"
+  },
+  {
+   "id": "frases",
+   "en": "Useful phrases",
+   "es": "Frases útiles"
+  }
+ ],
+ "no_guia": {
+  "comidas": [
+   "espetinho",
+   "chapa",
+   "porcao",
+   "guarnicao",
+   "farofa",
+   "jantinha",
+   "feijao-tropeiro",
+   "banana-da-terra",
+   "bolinho",
+   "mandioca",
+   "sobremesa"
+  ],
+  "bebidas": [
+   "cerveja",
+   "cachaca",
+   "caipirinha",
+   "ficha"
+  ]
+ },
+ "termos": [
+  {
+   "id": "espetinho",
+   "secao": "comidas",
+   "pt": "Espetinho",
+   "en": "Skewer",
+   "es": "Brocheta",
+   "explica_en": "Grilled meat, chicken or cheese on a stick",
+   "explica_es": "Carne, pollo o queso a la parrilla en un palito",
+   "categoria": "espetinhos",
+   "busca": [
+    "skewer",
+    "skewers",
+    "kebab",
+    "brocheta",
+    "brochetas",
+    "pincho"
+   ]
+  },
+  {
+   "id": "chapa",
+   "secao": "comidas",
+   "pt": "Chapa",
+   "en": "Sizzling platter",
+   "es": "Plancha",
+   "explica_en": "A big hot plate of grilled meats to share",
+   "explica_es": "Una plancha caliente con carnes para compartir",
+   "categoria": "chapas",
+   "busca": [
+    "platter",
+    "sizzling",
+    "plancha",
+    "parrillada"
+   ]
+  },
+  {
+   "id": "porcao",
+   "secao": "comidas",
+   "pt": "Porção",
+   "en": "Shareable portion",
+   "es": "Porción para compartir",
+   "explica_en": "Snacks served on a plate for the table",
+   "explica_es": "Picoteo servido en un plato para la mesa",
+   "categoria": "porcoes",
+   "busca": [
+    "portion",
+    "snack",
+    "snacks",
+    "fries",
+    "porcion",
+    "picoteo"
+   ]
+  },
+  {
+   "id": "picanha",
+   "secao": "comidas",
+   "pt": "Picanha",
+   "en": "Picanha (top sirloin cap)",
+   "es": "Picaña (tapa de cuadril)",
+   "explica_en": "Brazil's favorite beef cut",
+   "explica_es": "El corte de res favorito de Brasil",
+   "categoria": "espetinhos",
+   "busca": [
+    "sirloin",
+    "steak",
+    "beef",
+    "picana",
+    "res",
+    "carne"
+   ]
+  },
+  {
+   "id": "contrafile",
+   "secao": "comidas",
+   "pt": "Contrafilé",
+   "en": "Sirloin strip steak",
+   "es": "Bife de chorizo",
+   "explica_en": "A tender beef steak",
+   "explica_es": "Un corte de res tierno",
+   "categoria": "espetinhos",
+   "busca": [
+    "strip",
+    "striploin",
+    "bife"
+   ]
+  },
+  {
+   "id": "alcatra",
+   "secao": "comidas",
+   "pt": "Miolo de alcatra",
+   "en": "Top sirloin, center cut",
+   "es": "Corazón de cuadril",
+   "explica_en": "Lean and juicy beef",
+   "explica_es": "Carne de res magra y jugosa",
+   "categoria": "espetinhos",
+   "busca": [
+    "rump",
+    "cuadril"
+   ]
+  },
+  {
+   "id": "coracao",
+   "secao": "comidas",
+   "pt": "Coração",
+   "en": "Chicken hearts",
+   "es": "Corazones de pollo",
+   "explica_en": "A Brazilian barbecue classic",
+   "explica_es": "Un clásico del asado brasileño",
+   "categoria": "espetinhos",
+   "busca": [
+    "hearts",
+    "heart",
+    "corazones",
+    "corazon"
+   ]
+  },
+  {
+   "id": "linguica",
+   "secao": "comidas",
+   "pt": "Linguiça",
+   "en": "Brazilian pork sausage",
+   "es": "Chorizo brasileño",
+   "explica_en": "Grilled pork sausage",
+   "explica_es": "Chorizo de cerdo a la parrilla",
+   "categoria": "espetinhos",
+   "busca": [
+    "sausage",
+    "chorizo",
+    "salchicha"
+   ]
+  },
+  {
+   "id": "kafta",
+   "secao": "comidas",
+   "pt": "Kafta",
+   "en": "Kofta",
+   "es": "Kafta",
+   "explica_en": "Spiced ground beef on a skewer",
+   "explica_es": "Carne molida condimentada en brocheta",
+   "categoria": "espetinhos",
+   "busca": [
+    "kofta",
+    "kebab",
+    "ground beef"
+   ]
+  },
+  {
+   "id": "medalhao",
+   "secao": "comidas",
+   "pt": "Medalhão",
+   "en": "Bacon-wrapped medallion",
+   "es": "Medallón con tocino",
+   "explica_en": "Chicken, cheese or potato wrapped in bacon",
+   "explica_es": "Pollo, queso o papa envueltos en tocino",
+   "categoria": "espetinhos",
+   "busca": [
+    "medallion",
+    "bacon",
+    "medallon",
+    "tocino"
+   ]
+  },
+  {
+   "id": "queijo-coalho",
+   "secao": "comidas",
+   "pt": "Queijo coalho",
+   "en": "Grilled Brazilian cheese",
+   "es": "Queso coalho a la parrilla",
+   "explica_en": "Firm cheese that doesn't melt on the grill",
+   "explica_es": "Queso firme que no se derrite en la parrilla",
+   "categoria": "espetinhos",
+   "busca": [
+    "cheese",
+    "grilled cheese",
+    "queso"
+   ]
+  },
+  {
+   "id": "pao-de-alho",
+   "secao": "comidas",
+   "pt": "Pão de alho",
+   "en": "Garlic bread",
+   "es": "Pan de ajo",
+   "explica_en": "Grilled bread with garlic and cheese",
+   "explica_es": "Pan a la parrilla con ajo y queso",
+   "categoria": "paes",
+   "busca": [
+    "garlic",
+    "bread",
+    "pan",
+    "ajo"
+   ]
+  },
+  {
+   "id": "farofa",
+   "secao": "comidas",
+   "pt": "Farofa",
+   "en": "Toasted cassava flour",
+   "es": "Harina de mandioca tostada",
+   "explica_en": "Crunchy side, sprinkled over meat and rice",
+   "explica_es": "Acompañamiento crujiente para la carne y el arroz",
+   "categoria": null,
+   "busca": [
+    "cassava flour",
+    "harina"
+   ]
+  },
+  {
+   "id": "feijao-tropeiro",
+   "secao": "comidas",
+   "pt": "Feijão tropeiro",
+   "en": "Tropeiro beans",
+   "es": "Frijoles tropeiro",
+   "explica_en": "Beans with cassava flour, bacon, sausage and egg",
+   "explica_es": "Frijoles con harina de mandioca, tocino, chorizo y huevo",
+   "categoria": "guarnicoes",
+   "busca": [
+    "beans",
+    "frijoles",
+    "tropeiro"
+   ]
+  },
+  {
+   "id": "mandioca",
+   "secao": "comidas",
+   "pt": "Mandioca / Aipim",
+   "en": "Cassava",
+   "es": "Yuca",
+   "explica_en": "Fried or boiled, a Brazilian staple",
+   "explica_es": "Frita o cocida, básica en Brasil",
+   "categoria": "porcoes",
+   "busca": [
+    "cassava",
+    "yuca",
+    "manioc"
+   ],
+   "foto_da_categoria": false
+  },
+  {
+   "id": "torresmo",
+   "secao": "comidas",
+   "pt": "Torresmo",
+   "en": "Pork crackling",
+   "es": "Chicharrón",
+   "explica_en": "Crispy fried pork belly",
+   "explica_es": "Panceta de cerdo frita y crujiente",
+   "categoria": "porcoes",
+   "busca": [
+    "crackling",
+    "pork rind",
+    "chicharron"
+   ]
+  },
+  {
+   "id": "banana-da-terra",
+   "secao": "comidas",
+   "pt": "Banana da terra",
+   "en": "Plantain",
+   "es": "Plátano macho",
+   "explica_en": "Fried plantain, sweet and savory",
+   "explica_es": "Plátano frito, dulce y salado",
+   "categoria": "guarnicoes",
+   "busca": [
+    "plantain",
+    "platano"
+   ]
+  },
+  {
+   "id": "bolinho",
+   "secao": "comidas",
+   "pt": "Bolinho",
+   "en": "Fritter",
+   "es": "Croqueta",
+   "explica_en": "Fried croquettes, 6 per portion",
+   "explica_es": "Croquetas fritas, 6 por porción",
+   "categoria": "bolinhos",
+   "busca": [
+    "fritter",
+    "croquette",
+    "croqueta"
+   ]
+  },
+  {
+   "id": "jantinha",
+   "secao": "comidas",
+   "pt": "Jantinha",
+   "en": "Full plate",
+   "es": "Plato completo",
+   "explica_en": "Skewer with rice, tropeiro beans, egg, plantain and pork crackling",
+   "explica_es": "Brocheta con arroz, frijoles tropeiro, huevo, plátano y chicharrón",
+   "categoria": "jantinha",
+   "busca": [
+    "dinner",
+    "meal",
+    "plate",
+    "cena",
+    "plato"
+   ]
+  },
+  {
+   "id": "guarnicao",
+   "secao": "comidas",
+   "pt": "Guarnição",
+   "en": "Side dish",
+   "es": "Acompañamiento",
+   "explica_en": "Rice, beans, plantain and more",
+   "explica_es": "Arroz, frijoles, plátano y más",
+   "categoria": "guarnicoes",
+   "busca": [
+    "side",
+    "sides",
+    "rice",
+    "acompanamiento",
+    "arroz"
+   ]
+  },
+  {
+   "id": "sobremesa",
+   "secao": "comidas",
+   "pt": "Sobremesa",
+   "en": "Dessert",
+   "es": "Postre",
+   "explica_en": "Something sweet to finish",
+   "explica_es": "Algo dulce para terminar",
+   "categoria": "sobremesas",
+   "busca": [
+    "dessert",
+    "sweet",
+    "postre"
+   ]
+  },
+  {
+   "id": "cerveja",
+   "secao": "bebidas",
+   "pt": "Cerveja",
+   "en": "Beer",
+   "es": "Cerveza",
+   "explica_en": "Bottles: long neck or 600 ml to share",
+   "explica_es": "Botellas: long neck o 600 ml para compartir",
+   "categoria": "cervejas",
+   "busca": [
+    "beer",
+    "beers",
+    "lager",
+    "cerveza"
+   ]
+  },
+  {
+   "id": "chopp",
+   "secao": "bebidas",
+   "pt": "Chopp",
+   "en": "Draft beer",
+   "es": "Cerveza de barril",
+   "explica_en": "Fresh beer from the tap",
+   "explica_es": "Cerveza fresca de barril",
+   "categoria": "chopp",
+   "busca": [
+    "draft",
+    "draught",
+    "tap",
+    "barril"
+   ]
+  },
+  {
+   "id": "long-neck",
+   "secao": "bebidas",
+   "pt": "Long neck",
+   "en": "Small bottled beer",
+   "es": "Cerveza en botella chica",
+   "explica_en": "One bottle, just for you",
+   "explica_es": "Una botella, solo para ti",
+   "categoria": "cervejas",
+   "busca": [
+    "bottle",
+    "botella"
+   ]
+  },
+  {
+   "id": "seiscentos",
+   "secao": "bebidas",
+   "pt": "600 ml",
+   "en": "Large bottle to share",
+   "es": "Botella grande para compartir",
+   "explica_en": "The Brazilian way: one big bottle, small glasses",
+   "explica_es": "Al estilo brasileño: botella grande, vasos chicos",
+   "categoria": "cervejas",
+   "busca": [
+    "large",
+    "big bottle"
+   ]
+  },
+  {
+   "id": "balde",
+   "secao": "bebidas",
+   "pt": "Balde / Combo",
+   "en": "Beer bucket",
+   "es": "Cubeta de cervezas",
+   "explica_en": "6 or 15 bottles on ice",
+   "explica_es": "6 o 15 botellas con hielo",
+   "categoria": "combos",
+   "busca": [
+    "bucket",
+    "combo",
+    "cubeta"
+   ]
+  },
+  {
+   "id": "cachaca",
+   "secao": "bebidas",
+   "pt": "Cachaça",
+   "en": "Sugarcane spirit",
+   "es": "Aguardiente de caña",
+   "explica_en": "Brazil's national spirit",
+   "explica_es": "El destilado nacional de Brasil",
+   "categoria": "destilados",
+   "busca": [
+    "spirit",
+    "rum",
+    "aguardiente",
+    "shot"
+   ],
+   "foto_da_categoria": false
+  },
+  {
+   "id": "caipirinha",
+   "secao": "bebidas",
+   "pt": "Caipirinha",
+   "en": "Caipirinha",
+   "es": "Caipiriña",
+   "explica_en": "Cachaça, lime and sugar",
+   "explica_es": "Cachaça, lima y azúcar",
+   "categoria": "drinks",
+   "busca": [
+    "cocktail",
+    "cocktails",
+    "coctel",
+    "caipirina"
+   ]
+  },
+  {
+   "id": "dose",
+   "secao": "bebidas",
+   "pt": "Dose",
+   "en": "A shot",
+   "es": "Un trago",
+   "explica_en": "One serving of a spirit",
+   "explica_es": "Una medida de destilado",
+   "categoria": "destilados",
+   "busca": [
+    "shot",
+    "whisky",
+    "whiskey",
+    "vodka",
+    "trago"
+   ]
+  },
+  {
+   "id": "gelo",
+   "secao": "bebidas",
+   "pt": "Com gelo / Sem gelo",
+   "en": "With ice / No ice",
+   "es": "Con hielo / Sin hielo",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": [
+    "ice",
+    "hielo"
+   ]
+  },
+  {
+   "id": "gas",
+   "secao": "bebidas",
+   "pt": "Com gás / Sem gás",
+   "en": "Sparkling / Still",
+   "es": "Con gas / Sin gas",
+   "explica_en": "For water",
+   "explica_es": "Para el agua",
+   "categoria": "aguas",
+   "busca": [
+    "water",
+    "sparkling",
+    "still",
+    "agua"
+   ]
+  },
+  {
+   "id": "suco",
+   "secao": "bebidas",
+   "pt": "Suco",
+   "en": "Juice",
+   "es": "Jugo",
+   "explica_en": "Fresh or canned",
+   "explica_es": "Natural o en lata",
+   "categoria": "sucos",
+   "busca": [
+    "juice",
+    "lemonade",
+    "jugo",
+    "zumo",
+    "limonada"
+   ]
+  },
+  {
+   "id": "refrigerante",
+   "secao": "bebidas",
+   "pt": "Refrigerante",
+   "en": "Soda",
+   "es": "Refresco",
+   "explica_en": "Soft drinks",
+   "explica_es": "Bebidas gaseosas",
+   "categoria": "refrigerantes",
+   "busca": [
+    "soda",
+    "soft drink",
+    "coke",
+    "refresco",
+    "gaseosa"
+   ]
+  },
+  {
+   "id": "ficha",
+   "secao": "bebidas",
+   "pt": "Ficha",
+   "en": "Token",
+   "es": "Ficha",
+   "explica_en": "In 2-for-1 deals you get a second token for the free drink: use it before the deal ends",
+   "explica_es": "En las promos 2x1 recibes una segunda ficha para la bebida gratis: úsala antes de que termine la promo",
+   "categoria": null,
+   "busca": [
+    "token",
+    "voucher",
+    "2 for 1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "mesa-calcada",
+   "secao": "frases",
+   "pt": "Quero uma mesa na calçada",
+   "en": "I'd like a table outside",
+   "es": "Quisiera una mesa afuera",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": [
+    "outside",
+    "table",
+    "afuera",
+    "mesa"
+   ]
+  },
+  {
+   "id": "mesa-para",
+   "secao": "frases",
+   "pt": "Mesa para 4 pessoas, por favor",
+   "en": "A table for 4, please",
+   "es": "Una mesa para 4, por favor",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": []
+  },
+  {
+   "id": "mais-um",
+   "secao": "frases",
+   "pt": "Mais um, por favor",
+   "en": "One more, please",
+   "es": "Otro, por favor",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": []
+  },
+  {
+   "id": "conta",
+   "secao": "frases",
+   "pt": "A conta, por favor",
+   "en": "The check, please",
+   "es": "La cuenta, por favor",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": [
+    "check",
+    "bill",
+    "cuenta"
+   ]
+  },
+  {
+   "id": "banheiro",
+   "secao": "frases",
+   "pt": "Onde fica o banheiro?",
+   "en": "Where is the restroom?",
+   "es": "¿Dónde está el baño?",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": [
+    "restroom",
+    "toilet",
+    "bathroom",
+    "bano"
+   ]
+  },
+  {
+   "id": "garcom",
+   "secao": "frases",
+   "pt": "Garçom",
+   "en": "Waiter",
+   "es": "Mesero",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": []
+  },
+  {
+   "id": "couvert",
+   "secao": "frases",
+   "pt": "Couvert",
+   "en": "Cover charge. We don't charge one!",
+   "es": "Cubierto. ¡No lo cobramos!",
+   "explica_en": "",
+   "explica_es": "",
+   "categoria": null,
+   "busca": [
+    "cover"
+   ]
+  }
+ ]
+}
